@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Production No 1 To-do list</title>
+</head>
+<body>
+    <header>
+        <button class="icons" id="Menu"><img style="height: 30px; width: 30px;" src="assets/list 1.png.svg" alt=""></button>
+        <h3>TO DO LIST</h3>
+    </header>
+    <div id="side-bar" class="invisible">
+        <a href="#IU" class="navs">I & U</a>
+        <a href="#IN" class="navs">I & NU</a>
+        <a href="#NU" class="navs">NI & U</a>
+        <a href="#NINU" class="navs">NI & NU</a>
+        <a href="#finish" class="navs">Finished Tasks</a>
+    </div>
+        <div id="list" class="todo">
+            <div class="unfinished">
+                <div id="IU" style="border-color: red;"  class="cont">
+                    <div class="subhead">
+                        <h2 class="labels">Important & Urgent</h2>
+                        <p class="labels">(Do)</p>
+                        <hr>
+                    </div>
+                    <div class="tasks" id="1">
+
+                    </div>
+                </div>
+                <div id="IN" style="border-color: blue;" class="cont">
+                    <div class="subhead">    
+                        <h2 class="labels">Important & Not Urgent</h2>
+                        <p class="labels">(Do later)</p>
+                        <hr>
+                    </div>
+                    <div class="tasks" id="2">
+                        
+                    </div>
+                </div>
+                <div id="NU" style="border-color: yellow;" class="cont">
+                   <div class="subhead">   
+                       <h2  class="labels">Not Important & Urgent</h2> 
+                       <p class="labels">(Delegate)</p>
+                       <hr>
+                    </div>
+                    <div class="tasks" id="3">
+
+                    </div>
+                </div>
+                <div id="NINU" style="border-color: white;" class="cont">
+                    <div class="subhead">    
+                        <h2  class="labels">Not Important & Not Urgent</h2>
+                        <p class="labels">(Delete)</p>
+                        <hr>
+                    </div>
+                    <div class="tasks" id="4">
+
+                    </div>
+                </div>
+            </div>
+            <div id="finish">
+                <h2 class="labels">Finished Tasks</h2>
+                <hr>
+                <div id="finished-tasks">
+
+                </div>
+            </div>
+        </div>
+        <div id="form" class="form disappear">
+            <input type="text" name="Task name" id="task" placeholder="Enter the Task">
+            <select name="Priority" id="choice">
+                <option value="">[select~]</option>
+                <option value="1">Important & Urgent </option>
+                <option value="2">Important & Not Urgent </option>
+                <option value="3"> Not Important & Urgent </option>
+                <option value="4">Not Important & Not Urgent </option>
+            </select>
+            <div class="buttons">
+                <button id="cancel" class="design">Cancel</button>
+                <button id="create" class="design">Create Task</button>
+            </div>
+        </div>
+        <button id="add"><img class="icons" style="height: 50px;" src="assets/add 1.svg" alt=""></button>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</body>
+</html>
